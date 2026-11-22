@@ -810,6 +810,7 @@ const G = {
   parentHoard: ['Hoarder clearance when a parent hoards: still at home, moving into care, or after a death', '/blog/hoarder-clearance-when-a-parent-hoards/'],
   largeBer: ['Bereavement clearance in a large family home: room by room, at the family\'s pace', '/blog/bereavement-clearance-large-family-home/'],
   donate: ['House clearance donations: what a family home can give to people and charities', '/blog/house-clearance-donations/'],
+  landComm: ["A landlord's guide to clearing a commercial unit before the lease ends", '/blog/landlords-guide-clearing-commercial-unit-before-lease-ends/'],
 };
 const RELATED = {
   '/house-clearance/': ['choose', 'clHouse', 'cost', 'moving', 'wickQuote', 'portBung', 'ireland', 'donate', 'largeBer', 'parentHoard'],
@@ -817,7 +818,7 @@ const RELATED = {
   '/bereavement-clearance/': ['family', 'clBer', 'exec', 'probate', 'winter', 'largeBer'],
   '/blog/bereavement-clearance-dublin/': ['family', 'clBer', 'exec', 'probate'],
   '/hoarder-clearance/': ['hoard', 'choose', 'clHouse', 'carlowHoard', 'parentHoard'],
-  '/end-of-tenancy-clearance/': ['clLand', 'prop', 'clApt'],
+  '/end-of-tenancy-clearance/': ['clLand', 'prop', 'clApt', 'landComm'],
   '/attic-clearance/': ['attic', 'moving', 'clHouse', 'foxAttic', 'killAttic'],
   '/garage-clearance/': ['moving', 'clHouse', 'kilkFarm', 'foxGarage'],
   '/shed-clearance/': ['moving', 'clHouse', 'kilkFarm', 'foxShed'],
@@ -830,7 +831,7 @@ const RELATED = {
   '/blog/house-clearance-swords-guide/': ['clHouse', 'choose'],
   '/blog/house-clearance-bray-guide/': ['clHouse', 'choose', 'brayApt', 'wickQuote'],
   '/blog/house-clearance-naas-guide/': ['clHouse', 'choose'],
-  '/blog/preparing-rental-property-new-tenants/': ['clLand'],
+  '/blog/preparing-rental-property-new-tenants/': ['clLand', 'landComm'],
   '/blog/what-to-do-when-someone-dies-in-ireland/': ['family', 'clBer', 'greyBer', 'winter'],
   '/blog/can-you-clear-house-before-probate/': ['family', 'clBer', 'winter'],
   '/blog/clearing-deceased-relative-business-office/': ['family'],
