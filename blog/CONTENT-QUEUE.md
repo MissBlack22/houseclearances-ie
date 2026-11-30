@@ -1,6 +1,11 @@
 # Blog Content Queue
 
-Published (38): a landlord's guide to clearing a commercial unit before a lease ends (informational;
+Published (39): autumn garden clearance — getting ahead of leaf fall and cutbacks (informational;
+the Wildlife Act Section 40 hedge-cutting window as the reason late autumn/winter suits the hard
+cutbacks, brown bin vs civic amenity site for leaves and prunings, backyard burning is illegal,
+links /shed-clearance/, /garden-waste-clearance/, the household vs hazardous waste post and the
+garden clearance before selling post),
+a landlord's guide to clearing a commercial unit before a lease ends (informational;
 yield-up obligations, who pays for what's left, commercial waste permits vs household, links
 /office-clearance/, /warehouse-clearance/, /end-of-tenancy-clearance/ and the waste permit guide),
 hoarder clearance in Carlow — helping someone agree to a first clearance (local, Carlow; page layout,
@@ -59,21 +64,20 @@ Malahide to managewaste.ie and Dundrum to junkremoval.ie, so those three local g
 queue and replaced with topics in this site's own lane (Laois/Offaly border, Carlow landlords, Kilkenny storage).
 Do not re-add Maynooth, Malahide or Dundrum guides here.
 
-1. Autumn Garden Clearance: Getting Ahead of Leaf Fall and Cutbacks
-2. What to Do With an Old Piano Nobody Wants
-3. What Actually Happens to Recyclable Materials After a House Clearance
-4. Storage Unit vs House Clearance: Which Do You Actually Need? (cluster post, link to
+1. What to Do With an Old Piano Nobody Wants
+2. What Actually Happens to Recyclable Materials After a House Clearance
+3. Storage Unit vs House Clearance: Which Do You Actually Need? (cluster post, link to
     /storage-unit-clearance/)
-5. How to Prepare a Storage Unit for Clearance: A Quick Checklist (cluster post, link to
+4. How to Prepare a Storage Unit for Clearance: A Quick Checklist (cluster post, link to
     /storage-unit-clearance/)
-6. What to Do With a Storage Unit You've Genuinely Forgotten About (cluster post, link to
+5. What to Do With a Storage Unit You've Genuinely Forgotten About (cluster post, link to
     /storage-unit-clearance/)
-7. What Happens to a Deceased Relative's Storage Unit (cluster post bridging bereavement +
+6. What Happens to a Deceased Relative's Storage Unit (cluster post bridging bereavement +
     storage — link to /bereavement-clearance/ and /storage-unit-clearance/)
-8. The Difference Between Junk Removal and House Clearance
-9. What Counts as Bulky Waste in Dublin (And What Doesn't)
-10. How Much Does Furniture Removal Cost in Dublin? (cost-factors only, no invented prices)
-11. House Clearance in Carlow Town for Landlords Between Tenants (local, Carlow; link
+7. The Difference Between Junk Removal and House Clearance
+8. What Counts as Bulky Waste in Dublin (And What Doesn't)
+9. How Much Does Furniture Removal Cost in Dublin? (cost-factors only, no invented prices)
+10. House Clearance in Carlow Town for Landlords Between Tenants (local, Carlow; link
     /end-of-tenancy-clearance/ and the landlord checklist)
-12. Storage Unit Clearance in Kilkenny: Ending a Unit Paid For Since a Bereavement (local, Kilkenny; bridges
+11. Storage Unit Clearance in Kilkenny: Ending a Unit Paid For Since a Bereavement (local, Kilkenny; bridges
     bereavement + storage — link /storage-unit-clearance/ and /bereavement-clearance/)
