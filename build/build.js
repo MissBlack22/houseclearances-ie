@@ -814,11 +814,14 @@ const G = {
   glenHoard: ['Hoarder clearance in Glenageary: room by room, with the person who lives there', '/blog/hoarder-clearance-glenageary/'],
   sandyRoom: ['Room clearance in Sandycove: one room cleared, the rest of the house left as it is', '/blog/room-clearance-sandycove/'],
   cabStorage: ['Storage unit clean out in Cabinteely: emptied and swept before your notice date', '/blog/storage-unit-clean-out-cabinteely/'],
+  duleekBer: ['House clearance in Duleek after a bereavement: at the family\'s pace', '/blog/house-clearance-duleek/'],
+  dunshDown: ['House clearance in Dunshaughlin when you downsize: what fits, what goes', '/blog/house-clearance-dunshaughlin/'],
+  bettyBuild: ['House clearance in Bettystown before building work: empty rooms for the builder', '/blog/house-clearance-bettystown/'],
 };
 const RELATED = {
-  '/house-clearance/': ['choose', 'clHouse', 'cost', 'moving', 'wickQuote', 'portBung', 'ireland', 'donate', 'largeBer', 'parentHoard', 'sandyRoom'],
+  '/house-clearance/': ['choose', 'clHouse', 'cost', 'moving', 'wickQuote', 'portBung', 'ireland', 'donate', 'largeBer', 'parentHoard', 'sandyRoom', 'dunshDown', 'bettyBuild'],
   '/apartment-clearance/': ['clApt', 'clLand', 'choose', 'brayApt', 'newbApt'],
-  '/bereavement-clearance/': ['family', 'clBer', 'exec', 'probate', 'winter', 'largeBer'],
+  '/bereavement-clearance/': ['family', 'clBer', 'exec', 'probate', 'winter', 'largeBer', 'duleekBer'],
   '/blog/bereavement-clearance-dublin/': ['family', 'clBer', 'exec', 'probate'],
   '/hoarder-clearance/': ['hoard', 'choose', 'clHouse', 'carlowHoard', 'parentHoard', 'glenHoard'],
   '/end-of-tenancy-clearance/': ['clLand', 'prop', 'clApt', 'landComm'],
@@ -872,6 +875,9 @@ const RELATED = {
   '/blog/hoarder-clearance-glenageary/': ['hoard', 'parentHoard', 'carlowHoard', 'clHouse', 'donate'],
   '/blog/room-clearance-sandycove/': ['clHouse', 'moving', 'attic', 'choose', 'donate'],
   '/blog/storage-unit-clean-out-cabinteely/': ['storage', 'foxStorage', 'killStorage', 'moving', 'choose'],
+  '/blog/house-clearance-duleek/': ['family', 'clBer', 'exec', 'largeBer', 'donate'],
+  '/blog/house-clearance-dunshaughlin/': ['moving', 'clHouse', 'choose', 'donate', 'bettyBuild'],
+  '/blog/house-clearance-bettystown/': ['clHouse', 'moving', 'attic', 'choose', 'dunshDown'],
 };
 function relatedBlock(slug) {
   const keys = RELATED[slug];
