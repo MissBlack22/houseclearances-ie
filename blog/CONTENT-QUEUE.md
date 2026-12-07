@@ -1,6 +1,10 @@
 # Blog Content Queue
 
-Published (39): autumn garden clearance — getting ahead of leaf fall and cutbacks (informational;
+Published (40): what to do with an old piano nobody wants (informational;
+why pianos are hard to move or sell, music schools/community groups and free classifieds as
+donation/giveaway routes, council bulky waste collection caveats, why pianos are hard to recycle,
+links the old-sofa post, house clearance donations, house clearance and junk removal),
+autumn garden clearance — getting ahead of leaf fall and cutbacks (informational;
 the Wildlife Act Section 40 hedge-cutting window as the reason late autumn/winter suits the hard
 cutbacks, brown bin vs civic amenity site for leaves and prunings, backyard burning is illegal,
 links /shed-clearance/, /garden-waste-clearance/, the household vs hazardous waste post and the
@@ -64,20 +68,19 @@ Malahide to managewaste.ie and Dundrum to junkremoval.ie, so those three local g
 queue and replaced with topics in this site's own lane (Laois/Offaly border, Carlow landlords, Kilkenny storage).
 Do not re-add Maynooth, Malahide or Dundrum guides here.
 
-1. What to Do With an Old Piano Nobody Wants
-2. What Actually Happens to Recyclable Materials After a House Clearance
-3. Storage Unit vs House Clearance: Which Do You Actually Need? (cluster post, link to
+1. What Actually Happens to Recyclable Materials After a House Clearance
+2. Storage Unit vs House Clearance: Which Do You Actually Need? (cluster post, link to
     /storage-unit-clearance/)
-4. How to Prepare a Storage Unit for Clearance: A Quick Checklist (cluster post, link to
+3. How to Prepare a Storage Unit for Clearance: A Quick Checklist (cluster post, link to
     /storage-unit-clearance/)
-5. What to Do With a Storage Unit You've Genuinely Forgotten About (cluster post, link to
+4. What to Do With a Storage Unit You've Genuinely Forgotten About (cluster post, link to
     /storage-unit-clearance/)
-6. What Happens to a Deceased Relative's Storage Unit (cluster post bridging bereavement +
+5. What Happens to a Deceased Relative's Storage Unit (cluster post bridging bereavement +
     storage — link to /bereavement-clearance/ and /storage-unit-clearance/)
-7. The Difference Between Junk Removal and House Clearance
-8. What Counts as Bulky Waste in Dublin (And What Doesn't)
-9. How Much Does Furniture Removal Cost in Dublin? (cost-factors only, no invented prices)
-10. House Clearance in Carlow Town for Landlords Between Tenants (local, Carlow; link
+6. The Difference Between Junk Removal and House Clearance
+7. What Counts as Bulky Waste in Dublin (And What Doesn't)
+8. How Much Does Furniture Removal Cost in Dublin? (cost-factors only, no invented prices)
+9. House Clearance in Carlow Town for Landlords Between Tenants (local, Carlow; link
     /end-of-tenancy-clearance/ and the landlord checklist)
-11. Storage Unit Clearance in Kilkenny: Ending a Unit Paid For Since a Bereavement (local, Kilkenny; bridges
+10. Storage Unit Clearance in Kilkenny: Ending a Unit Paid For Since a Bereavement (local, Kilkenny; bridges
     bereavement + storage — link /storage-unit-clearance/ and /bereavement-clearance/)
