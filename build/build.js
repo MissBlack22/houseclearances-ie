@@ -820,11 +820,14 @@ const G = {
   kildareHub: ['House clearance in Kildare: every town and village we cover', '/blog/house-clearance-kildare/'],
   calvCare: ['House clearance in Calverstown: making room for care at home', '/blog/house-clearance-calverstown/'],
   eadesAbroad: ['House clearance in Eadestown before you move abroad', '/blog/house-clearance-eadestown/'],
+  clonBegin: ['House clearance in Clontarf: where to begin, and what can wait', '/blog/house-clearance-clontarf-where-to-begin/'],
+  dunTall: ['House clearance in Dún Laoghaire: tall houses, floor by floor', '/blog/house-clearance-dun-laoghaire-tall-houses/'],
+  rushAunt: ['House clearance in Rush for an aunt, an uncle or a relative who lived alone', '/blog/house-clearance-rush-aunt-or-uncle/'],
 };
 const RELATED = {
-  '/house-clearance/': ['choose', 'clHouse', 'cost', 'moving', 'wickQuote', 'portBung', 'ireland', 'donate', 'largeBer', 'parentHoard', 'sandyRoom', 'dunshDown', 'bettyBuild', 'kildareHub'],
+  '/house-clearance/': ['choose', 'clHouse', 'cost', 'moving', 'wickQuote', 'portBung', 'ireland', 'donate', 'largeBer', 'parentHoard', 'sandyRoom', 'dunshDown', 'bettyBuild', 'kildareHub', 'clonBegin', 'dunTall'],
   '/apartment-clearance/': ['clApt', 'clLand', 'choose', 'brayApt', 'newbApt'],
-  '/bereavement-clearance/': ['family', 'clBer', 'exec', 'probate', 'winter', 'largeBer', 'duleekBer'],
+  '/bereavement-clearance/': ['family', 'clBer', 'exec', 'probate', 'winter', 'largeBer', 'duleekBer', 'clonBegin', 'rushAunt'],
   '/blog/bereavement-clearance-dublin/': ['family', 'clBer', 'exec', 'probate'],
   '/hoarder-clearance/': ['hoard', 'choose', 'clHouse', 'carlowHoard', 'parentHoard', 'glenHoard'],
   '/end-of-tenancy-clearance/': ['clLand', 'prop', 'clApt', 'landComm'],
@@ -841,12 +844,12 @@ const RELATED = {
   '/blog/house-clearance-bray-guide/': ['clHouse', 'choose', 'brayApt', 'wickQuote'],
   '/blog/house-clearance-naas-guide/': ['clHouse', 'choose', 'kildareHub'],
   '/blog/preparing-rental-property-new-tenants/': ['clLand', 'landComm'],
-  '/blog/what-to-do-when-someone-dies-in-ireland/': ['family', 'clBer', 'greyBer', 'winter'],
+  '/blog/what-to-do-when-someone-dies-in-ireland/': ['family', 'clBer', 'greyBer', 'winter', 'rushAunt'],
   '/blog/can-you-clear-house-before-probate/': ['family', 'clBer', 'winter'],
   '/blog/clearing-deceased-relative-business-office/': ['family'],
   '/blog/how-to-choose-a-house-clearance-company-ireland/': ['clHouse', 'ireland'],
   '/blog/moving-house-what-to-clear-before-you-move/': ['clMove', 'eadesAbroad'],
-  '/blog/clearing-a-loved-ones-home-after-a-death-dublin/': ['clBer'],
+  '/blog/clearing-a-loved-ones-home-after-a-death-dublin/': ['clBer', 'clonBegin'],
   '/blog/house-clearance-newbridge-guide/': ['clHouse', 'choose', 'cost', 'kildareHub'],
   '/blog/bereavement-clearance-athy/': ['exec', 'clBer', 'family', 'kildareHub'],
   '/blog/bereavement-clearance-carlow-town/': ['probate', 'clBer', 'exec'],
@@ -884,6 +887,13 @@ const RELATED = {
   '/blog/house-clearance-kildare/': ['clHouse', 'choose', 'cost', 'donate', 'calvCare', 'eadesAbroad'],
   '/blog/house-clearance-calverstown/': ['sandyRoom', 'clHouse', 'choose', 'donate', 'kildareHub'],
   '/blog/house-clearance-eadestown/': ['moving', 'clMove', 'choose', 'donate', 'kildareHub'],
+  '/blog/house-clearance-clontarf-where-to-begin/': ['clHouse', 'family', 'probate', 'exec', 'largeBer', 'choose'],
+  '/blog/house-clearance-dun-laoghaire-tall-houses/': ['clHouse', 'attic', 'largeBer', 'cost', 'choose', 'clonBegin'],
+  '/blog/house-clearance-rush-aunt-or-uncle/': ['exec', 'probate', 'family', 'clBer', 'clonBegin', 'donate'],
+  // Location pages: only the towns that have their own guide (the block is empty for every other town).
+  '/locations/clontarf/': ['clonBegin', 'clHouse', 'choose'],
+  '/locations/dun-laoghaire/': ['dunTall', 'clHouse', 'choose'],
+  '/locations/rush/': ['rushAunt', 'clHouse', 'choose'],
 };
 function relatedBlock(slug) {
   const keys = RELATED[slug];
@@ -973,7 +983,7 @@ function build() {
     const townName = frag.meta.h1.replace('House Clearance in ', '');
     const crumb = `<a href="/">Home</a> &rsaquo; <a href="/locations/">Areas We Cover</a> &rsaquo; ${townName}`;
     const heroImg = `<img class="hero-photo" src="/images/house-clearance-van-dublin.jpg" alt="The HouseClearances.ie van with its tail lift down, loading furniture during a clearance" loading="lazy">`;
-    const bodyWithImg = frag.body.replace(/(<h1>.*?<\/h1>)/, `$1\n${heroImg}`) + '\n' + gallerySection() + '\n' + reviewsSection(null, 'What Our Customers Say', false, { n: 3, seed: frag.meta.slug });
+    const bodyWithImg = frag.body.replace(/(<h1>.*?<\/h1>)/, `$1\n${heroImg}`) + relatedBlock(frag.meta.slug) + '\n' + gallerySection() + '\n' + reviewsSection(null, 'What Our Customers Say', false, { n: 3, seed: frag.meta.slug });
     writePage(frag.meta.slug, page(frag.meta, bodyWithImg, crumb));
     locCount++;
   }
