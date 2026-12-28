@@ -1,6 +1,10 @@
 # Blog Content Queue
 
-Published (42): storage unit vs house clearance — which do you actually need (informational;
+Published (43): how to prepare a storage unit for clearance — a quick checklist (informational;
+contract notice periods and minimum terms, sorting what's kept before the clearance, items a
+clearance can't take, contents insurance, access and getting a price from photos, links
+/storage-unit-clearance/, the storage-vs-clearance post and the storage-unit-costing-more-than-worth post),
+storage unit vs house clearance — which do you actually need (informational;
 how to tell whether a situation calls for temporary storage or a full clearance, the recurring-cost
 trade-off of storage, when both are needed together for bereavement/sale situations, links the
 storage-unit-costing-more-than-worth post, the old-sofa post and /storage-unit-clearance/),
@@ -76,16 +80,14 @@ Malahide to managewaste.ie and Dundrum to junkremoval.ie, so those three local g
 queue and replaced with topics in this site's own lane (Laois/Offaly border, Carlow landlords, Kilkenny storage).
 Do not re-add Maynooth, Malahide or Dundrum guides here.
 
-1. How to Prepare a Storage Unit for Clearance: A Quick Checklist (cluster post, link to
+1. What to Do With a Storage Unit You've Genuinely Forgotten About (cluster post, link to
     /storage-unit-clearance/)
-2. What to Do With a Storage Unit You've Genuinely Forgotten About (cluster post, link to
-    /storage-unit-clearance/)
-3. What Happens to a Deceased Relative's Storage Unit (cluster post bridging bereavement +
+2. What Happens to a Deceased Relative's Storage Unit (cluster post bridging bereavement +
     storage — link to /bereavement-clearance/ and /storage-unit-clearance/)
-4. The Difference Between Junk Removal and House Clearance
-5. What Counts as Bulky Waste in Dublin (And What Doesn't)
-6. How Much Does Furniture Removal Cost in Dublin? (cost-factors only, no invented prices)
-7. House Clearance in Carlow Town for Landlords Between Tenants (local, Carlow; link
+3. The Difference Between Junk Removal and House Clearance
+4. What Counts as Bulky Waste in Dublin (And What Doesn't)
+5. How Much Does Furniture Removal Cost in Dublin? (cost-factors only, no invented prices)
+6. House Clearance in Carlow Town for Landlords Between Tenants (local, Carlow; link
     /end-of-tenancy-clearance/ and the landlord checklist)
-8. Storage Unit Clearance in Kilkenny: Ending a Unit Paid For Since a Bereavement (local, Kilkenny; bridges
+7. Storage Unit Clearance in Kilkenny: Ending a Unit Paid For Since a Bereavement (local, Kilkenny; bridges
     bereavement + storage — link /storage-unit-clearance/ and /bereavement-clearance/)
