@@ -499,7 +499,7 @@ function buildOrgSchema(meta) {
       "description": "House, apartment, garage, shed, attic, storage and commercial clearance across Dublin and Leinster. Fully insured, authorised waste carrier.",
       "address": { "@type": "PostalAddress", "addressLocality": "Athy", "addressRegion": "County Kildare", "addressCountry": "IE" },
       "areaServed": ["Dublin", "County Kildare", "County Wicklow", "County Kilkenny", "County Carlow"].map(n => ({ "@type": "AdministrativeArea", "name": n })),
-      "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "17:00" }]
+      "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00" }]
     },
     {
       "@type": "WebSite",
@@ -761,7 +761,7 @@ ${bodyWithForm}
       <a href="tel:+353598652981">Phone: 059 865 2981</a>
       <a href="${WA_PHOTO_LINK}" target="_blank" rel="noopener">Send Photos on WhatsApp</a>
       <a href="mailto:info@houseclearances.ie">info@houseclearances.ie</a>
-      <span class="footer-hours">Mon&ndash;Sat: 8am &ndash; 5pm</span>
+      <span class="footer-hours">Mon&ndash;Fri: 8am &ndash; 5pm</span>
     </div>
   </div>
   <div class="footer-bottom">
@@ -793,7 +793,7 @@ const G = {
   attic:   ["What's usually worth keeping from an attic", '/blog/attic-clearance-what-to-keep/'],
   greyBer: ['Bereavement clearance in Greystones: a timeline from the funeral to the sale', '/blog/bereavement-clearance-greystones/'],
   brayApt: ['Apartment clearance in Bray: end of tenancy, estates and handing back the keys', '/blog/apartment-clearance-bray/'],
-  portSat: ['House clearance in Portlaoise when you can only be there on a Saturday', '/blog/house-clearance-portlaoise-saturday-plan/'],
+  portSat: ['House clearance in Portlaoise when you can only be there at the weekend', '/blog/house-clearance-portlaoise-saturday-plan/'],
   kilkFarm: ['Bereavement clearance in Kilkenny: farmhouses, outbuildings and a lifetime of tools', '/blog/bereavement-clearance-kilkenny-farmhouses-and-outbuildings/'],
   winter:  ['Clearing an empty house over the winter: heating, damp, short days and the order of work', '/blog/clearing-an-empty-house-over-the-winter/'],
   wickQuote: ['House clearance in Wicklow Town and Arklow: getting a quote right first time from photos', '/blog/house-clearance-wicklow-town-arklow/'],

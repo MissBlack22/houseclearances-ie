@@ -41,7 +41,7 @@ bereavement clearance in Greystones — a timeline from the funeral to the sale 
 takes the place of the former queue item "House Clearance in Greystones: A Local Guide"),
 apartment clearance in Bray — end of tenancy, estates and handing back the keys (local, Wicklow; takes the
 place of the former queue item "Clearing an Apartment Before Handing Back the Keys"),
-house clearance in Portlaoise when you can only be there on a Saturday (local, Laois/Kildare border),
+house clearance in Portlaoise when you can only be there at the weekend: you sort, we clear on a weekday (local, Laois/Kildare border),
 DIY house clearance vs hiring a professional — what it actually costs you,
 full vs partial house clearance — what's the difference,
 WEEE rules and what happens to old electronics during a clearance,
@@ -74,6 +74,15 @@ damage, 90-day dispute window, links to /end-of-tenancy-clearance/).
 Next up, in order — one per automation run. Each should follow the same rules as every page on
 this site: no fabricated reviews, stats, credentials or landmarks; real photos only from the
 approved/privacy-screened pool in site-assets/images/; no medical claims in hoarder content.
+
+Owner rules (29 December 2026), for every new post and every change:
+- Hours are Monday to Friday, 8am to 5pm. No Saturdays, no Sundays, no "six days a week". An early morning or an
+  evening may only be mentioned for offices, by arrangement.
+- We do not offer deep cleaning, end-of-tenancy cleaning or power washing. Rooms are left empty and swept.
+- We do not cut gardens back: no grass, hedges, brambles or trees. We only take away what is already cut, garden
+  furniture, decking, fencing and junk.
+- We do not take paint. Never list paint tins among the things that go.
+- Never use a photo of the workshop with the pillar drill, the benches or the parts drawers.
 
 Keyword ownership (2026-11-09): Maynooth belongs to propertyclearance.ie (it already has a Maynooth guide),
 Malahide to managewaste.ie and Dundrum to junkremoval.ie, so those three local guides were removed from this
