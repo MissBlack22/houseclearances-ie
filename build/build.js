@@ -6,6 +6,9 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const SITE = path.join(ROOT, 'site');
+// Proof codes for the home page only (30 Dec 2026: the business listing on ChatGPT). One tag per line in build/home-head.html.
+const HOME_HEAD_FILE = path.join(__dirname, 'home-head.html');
+const HOME_HEAD = fs.existsSync(HOME_HEAD_FILE) ? '\n' + fs.readFileSync(HOME_HEAD_FILE, 'utf8').trim() : '';
 const WA_NUMBER = '353830904545';
 const WA_PHOTO_LINK = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Hi, I'd like a clearance quote. Photos of the property are attached. Area: ")}`;
 const WA_BEREAVEMENT_LINK = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Hi, I'd like a quote for a bereavement house clearance. I'll send photos or a short video of the property. Area: ")}`;
@@ -665,7 +668,7 @@ function page(meta, body, breadcrumb) {
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/images/brand/apple-touch-icon.png">
-<meta name="theme-color" content="#102A43">
+<meta name="theme-color" content="#102A43">${meta.slug === '/' ? HOME_HEAD : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
